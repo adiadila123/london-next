@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+.DS_Store
+.idea
+.impeccable
+.env*
+EFECTE.md
+EFECTE.pdf
+AGENTS.md
